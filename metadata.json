@@ -1,0 +1,19 @@
+{
+    "title": "Python: Numeric Type Conversions",
+    "slug": "python-numeric-type-conversions",
+    "description": "Convert between int and float using int(), float(), and round() for common numeric conversions.",
+    "authors": [
+        "chris-cooling"
+    ],
+    "tags": [
+        "python"
+    ],
+    "duration": 4,
+    "prerequisites": [
+        "programming-integers-and-floats",
+        "python-print"
+    ],
+    "related": [
+        "python-type-function"
+    ]
+}
