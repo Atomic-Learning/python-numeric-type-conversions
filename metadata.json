@@ -11,7 +11,8 @@
     "duration": 4,
     "prerequisites": [
         "programming-integers-and-floats",
-        "python-print"
+        "python-print",
+        "programming-calling-functions"
     ],
     "related": [
         "python-type-function"
