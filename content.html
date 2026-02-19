@@ -23,14 +23,17 @@ print(float(-2))</py-cell>
 <p>Use the <code class="language-python">round</code> function to round a float to the nearest whole number and return an integer:</p>
 
 <py-cell>print(round(3.4))
-print(round(3.5))
+print(round(3.5)) # Midway between rounds up
 print(round(3.6))</py-cell>
 
 <h3>Rounding to a Specific Number of Decimal Places</h3>
 
-<p>You can also round to a specific number of decimal places by passing a second argument to <code class="language-python">round()</code>:</p>
+<p>You can also round to a specific number of decimal places by passing a second integer argument to <code class="language-python">round</code>:</p>
 
 <py-cell>print(round(3.14159, 2))
 print(round(3.14159, 3))</py-cell>
 
-In this case, the value returned will be a float, even if the result is a whole number:
+In this case, the value returned will be a float with the specified number of decimal places, even if the result is a whole number:
+
+<py-cell>print(round(3, 2))
+print(round(0.000001, 2))</py-cell>
